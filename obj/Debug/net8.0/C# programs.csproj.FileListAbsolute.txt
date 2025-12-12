@@ -1,0 +1,14 @@
+/Users/vishal/Documents/C# programs/bin/Debug/net8.0/C# programs
+/Users/vishal/Documents/C# programs/bin/Debug/net8.0/C# programs.deps.json
+/Users/vishal/Documents/C# programs/bin/Debug/net8.0/C# programs.runtimeconfig.json
+/Users/vishal/Documents/C# programs/bin/Debug/net8.0/C# programs.dll
+/Users/vishal/Documents/C# programs/bin/Debug/net8.0/C# programs.pdb
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/C# programs.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/C# programs.AssemblyInfoInputs.cache
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/C# programs.AssemblyInfo.cs
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/C# programs.csproj.CoreCompileInputs.cache
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/C# programs.dll
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/refint/C# programs.dll
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/C# programs.pdb
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/C# programs.genruntimeconfig.cache
+/Users/vishal/Documents/C# programs/obj/Debug/net8.0/ref/C# programs.dll
